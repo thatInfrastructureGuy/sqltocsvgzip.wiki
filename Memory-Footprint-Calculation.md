@@ -1,5 +1,9 @@
 * Default PartUploadSize = 50 Mb
-* Memory Formula Calculation: For 2 core /4 vcpu (=> 350 Mb)
+* Memory Requirements: 
+    * For 2 core /4 vcpu 
+    * (4 + 3) x 50
+    * 350 Mb
+* Memory Calculation:
     * csv buffer size   = 50 Mb
     * gzip buffer size  = 50 Mb
     * gzip Upload queue = 4 x gzipped buffers + use 1 temporary buffer
